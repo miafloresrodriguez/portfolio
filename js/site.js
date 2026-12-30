@@ -16,7 +16,7 @@
     { img: 'animador-reel', w: 672, h: 1096, alt: { es: 'Fotograma del video: Rommel Bonilla, estudiante de Animación Digital, habla a cámara', en: 'Video still: Rommel Bonilla, a Digital Animation student, speaks to camera' },
       titulo: { es: 'Animador destacado', en: 'Featured animator' },
       texto: { es: 'Pieza sobre Rommel Bonilla, estudiante de Animación Digital en UNITEC: su proceso creativo y el uso ético de la inteligencia artificial en su arte.', en: 'A piece on Rommel Bonilla, a Digital Animation student at UNITEC: his creative process and the ethical use of AI in his art.' },
-      rol: { es: 'Conceptualización y producción', en: 'Concept and production' },
+      rol: { es: 'Conceptualización, producción y edición', en: 'Concept, production and editing' },
       estado: { es: 'Publicado en junio de 2026', en: 'Published June 2026' },
       url: 'https://www.instagram.com/reel/DZ2i0HmADJ9/', enlace: { es: 'Ver el video en Instagram', en: 'Watch the video on Instagram' } },
     { img: 'corto-2323', w: 709, h: 880, alt: { es: 'Afiche de 23:23: varias manos asoman por una puerta entreabierta', en: '23:23 poster: several hands reach around a half-open door' },
